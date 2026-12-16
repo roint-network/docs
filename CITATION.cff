@@ -1,0 +1,17 @@
+# How to cite this repository. GitHub shows it as "Cite this repository".
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: "ROInt handbook, research plan, and protocols"
+type: software
+authors:
+  - name: "ROInt.network contributors"
+    website: "https://roint.network"
+abstract: "The ROInt handbook: the research plan, data-collection protocols, and project documentation for an open network for machine olfaction."
+repository-code: "https://github.com/roint-network/docs"
+url: "https://roint.network"
+license: CC-BY-4.0
+keywords:
+  - "machine olfaction"
+  - "electronic nose"
+  - "research protocol"
+  - "open science"
