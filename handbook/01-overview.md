@@ -49,10 +49,10 @@ fine after that. Don't call a ROInt Node a validator, miner, or full node.
 | `roint-admin-dashboard` | **Proprietary, private** | Operators' console: settings, moderation, verifications review, chain, team, audit |
 | `roint-firmware` | Apache-2.0 | ESP32 / ESP32-S3 node firmware (PlatformIO) |
 | `roint-contracts` | Apache-2.0 | `NodeRegistry.sol` (node identity + transfers), `ROIntToken.sol` (tROINT), `RewardDistributor.sol` (cumulative Merkle claims); deployed on Agung |
-| `roint-sdk` | Apache-2.0 | TypeScript client and independent signature verification |
+| `roint-sdk` | Apache-2.0 | TypeScript SDK, on npm as [`@roint/sdk`](https://www.npmjs.com/package/@roint/sdk): API client, signature verification, Peaq helpers |
 | `roint-network-core`, `roint-network-node` | Apache-2.0 | Reserved / early. Network-side software built here gets its own public name (for example *ROInt Verifier*), so "node" always means the sensor device |
 | `hardware-design-files` | MIT (CERN-OHL planned) | Hardware designs (placeholder until the first board files) |
-| `roint-sdk-python` | Apache-2.0 | Python SDK `roint` for the Open API |
+| `roint-sdk-python` | Apache-2.0 | Python SDK, on PyPI as [`roint`](https://pypi.org/project/roint/), for the Open API |
 | `docs` | CC BY 4.0 | This handbook, research plan, and protocols |
 | `.github` | Apache-2.0 | Org profile, contributing, security policy |
 
