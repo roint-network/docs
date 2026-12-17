@@ -1,5 +1,7 @@
 # ROInt.network documentation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25315777.svg)](https://doi.org/10.5281/zenodo.25315777)
+
 The handbook for ROInt.network (Real-time Olfactory Intelligence Network): an open network of
 low-cost electronic noses that sign their readings, with proofs and node identities on the Peaq
 blockchain and open AI models trained on the data.
